@@ -1,0 +1,289 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Umut Can Şahin — Oyun Geliştirici & Kişisel Portföy</title>
+  <meta name="description" content="Umut Can Şahin kişisel portföy, bağımsız oyun projeleri (Unity, Android/Kotlin, Godot) ve yazılım çalışmaları." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;600&family=Space+Grotesk:wght@600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="bg-glow bg-glow-1" aria-hidden="true"></div>
+  <div class="bg-glow bg-glow-2" aria-hidden="true"></div>
+
+  <!-- Navbar -->
+  <header class="navbar">
+    <div class="container nav-inner">
+      <a href="#top" class="brand">
+        <span class="brand-dot"></span>
+        <span>UMUT<span class="accent">.DEV</span></span>
+      </a>
+      <nav class="nav-links" aria-label="Ana Menü">
+        <a href="#hakkimda">Hakkımda</a>
+        <a href="#projeler">Çalışmalarım</a>
+        <a href="#yetenekler">Yetenekler</a>
+        <a href="#iletisim" class="nav-cta">İletişim</a>
+      </nav>
+      <button class="menu-toggle" id="menuToggle" aria-label="Menüyü Aç">☰</button>
+    </div>
+  </header>
+
+  <main id="top">
+    <!-- Hero -->
+    <section class="hero container">
+      <div class="hero-content reveal">
+        <div class="status-pill">
+          <span class="pulse-dot"></span>
+          <span>Yeni projelere & iş birliklerine açık</span>
+        </div>
+        <h1>
+          Merhaba, ben <span class="gradient-text">Umut Can Şahin</span>.
+          <br />Özgün oyunlar ve dijital deneyimler geliştiriyorum.
+        </h1>
+        <p class="hero-desc">
+          Bağımsız oyun geliştirici ve yazılım meraklısı. Taktiksel RPG mekanikleri,
+          akıcı 2D pixel-art platformer'lar, temiz arayüzler ve oyuncuya gerçekten
+          hissettiren sistemler tasarlıyorum.
+        </p>
+        <div class="hero-actions">
+          <a href="#projeler" class="btn btn-primary">Çalışmalarımı İncele</a>
+          <a href="#iletisim" class="btn btn-secondary">İletişime Geç</a>
+        </div>
+      </div>
+
+      <div class="hero-card reveal">
+        <div class="terminal-bar">
+          <span class="t-dot red"></span>
+          <span class="t-dot yellow"></span>
+          <span class="t-dot green"></span>
+          <span class="t-title">umut_profile.json</span>
+        </div>
+        <pre class="terminal-body"><code>{
+  <span class="k">"isim"</span>: <span class="s">"Umut Can Şahin"</span>,
+  <span class="k">"odak"</span>: [
+    <span class="s">"Indie Oyun Geliştirme"</span>,
+    <span class="s">"Taktiksel Sistem &amp; Denge"</span>,
+    <span class="s">"2D Pixel-Art &amp; Game Feel"</span>
+  ],
+  <span class="k">"motorlar"</span>: [<span class="s">"Unity 6"</span>, <span class="s">"Android Studio"</span>, <span class="s">"Godot 4"</span>],
+  <span class="k">"aktif_projeler"</span>: <span class="n">2</span>,
+  <span class="k">"durum"</span>: <span class="s">"Sürekli üretiyor ⚡"</span>
+}</code></pre>
+      </div>
+    </section>
+
+    <!-- Hakkımda -->
+    <section id="hakkimda" class="section container">
+      <div class="section-head reveal">
+        <span class="eyebrow">01 / HAKKIMDA</span>
+        <h2>Kısaca Ben & Yaklaşımım</h2>
+      </div>
+      <div class="about-grid">
+        <div class="about-text glass-card reveal">
+          <p>
+            Klişe kopyalar yerine <strong>özgün mekaniklere</strong>, oyuncunun kararlarını
+            ödüllendiren derin gelişim sistemlerine ve tatmin edici oyun hissine
+            (<em>game feel</em>) odaklanıyorum.
+          </p>
+          <p>
+            Bir fikri sıfırdan alıp konsept tasarımından kod mimarisine, UI/UX cilasından
+            test ve yayına kadar uçtan uca geliştirmeyi seviyorum.
+          </p>
+        </div>
+        <div class="highlights-grid">
+          <div class="highlight-card glass-card reveal">
+            <div class="h-icon">🎮</div>
+            <h3>Oyun Mekanikleri</h3>
+            <p>Aktif savaş kontrolü, savuşturma, kombo sistemleri ve hassas platformer fiziği.</p>
+          </div>
+          <div class="highlight-card glass-card reveal">
+            <div class="h-icon">🧩</div>
+            <h3>Derin Sistem Tasarımı</h3>
+            <p>Stat formülleri, rün devreleri, affix'li ekipman ekonomisi ve zorlu denge kurgusu.</p>
+          </div>
+          <div class="highlight-card glass-card reveal">
+            <div class="h-icon">✨</div>
+            <h3>Pixel-Art & UI Cilası</h3>
+            <p>Okunaklı HUD tasarımı, parçacık/VFX efektleri, ekran sarsıntısı ve animasyon hissi.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Projeler -->
+    <section id="projeler" class="section container">
+      <div class="section-head reveal">
+        <span class="eyebrow">02 / ÇALIŞMALARIM</span>
+        <h2>Öne Çıkan Projeler</h2>
+      </div>
+
+      <div class="filter-bar reveal" role="tablist" aria-label="Proje Filtreleri">
+        <button class="filter-btn active" data-filter="all">Tümü</button>
+        <button class="filter-btn" data-filter="unity">Unity / C#</button>
+        <button class="filter-btn" data-filter="android">Android / Kotlin</button>
+        <button class="filter-btn" data-filter="other">Diğer</button>
+      </div>
+
+      <div class="projects-grid" id="projectsGrid">
+        <!-- Proje 1 -->
+        <article class="project-card glass-card reveal" data-category="unity">
+          <div class="project-banner banner-arena">
+            <span class="project-tag">Unity 6.3 • C# • URP 2D</span>
+            <div class="banner-title">PIXEL DOMINATION<br />ARENA</div>
+          </div>
+          <div class="project-body">
+            <h3>Pixel Domination Arena</h3>
+            <p>
+              Aktif kahraman kontrolü, zamanlamalı savuşturma, 35+ stat, 72 rün &amp;
+              takımyıldızı devresi, 12 sınıflar arası kombo ve 7 özgün mantık diyarıyla
+              zorlu taktiksel gelişim RPG'si.
+            </p>
+            <div class="tech-pills">
+              <span>Unity 6</span>
+              <span>C#</span>
+              <span>New Input System</span>
+              <span>NUnit</span>
+            </div>
+            <div class="project-footer">
+              <button class="btn-link" data-modal="arena">Detayları Gör →</button>
+            </div>
+          </div>
+        </article>
+
+        <!-- Proje 2 -->
+        <article class="project-card glass-card reveal" data-category="android">
+          <div class="project-banner banner-rolo">
+            <span class="project-tag">Android • Kotlin • Canvas</span>
+            <div class="banner-title">ROLO:<br />PİXEL MACERASI</div>
+          </div>
+          <div class="project-body">
+            <h3>Rolo: Pixel Macerası</h3>
+            <p>
+              16-bit özel pixel-art motoru, 12 bölüm, duvar kayması/zıplaması, kostüm ve yüz
+              mağazası, hazine sandıkları, temalı lav/neon engeller ve boss savaşlarıyla
+              mobil 2D platformer.
+            </p>
+            <div class="tech-pills">
+              <span>Kotlin</span>
+              <span>Android Studio</span>
+              <span>SurfaceView</span>
+              <span>Pixel-Art</span>
+            </div>
+            <div class="project-footer">
+              <button class="btn-link" data-modal="rolo">Detayları Gör →</button>
+            </div>
+          </div>
+        </article>
+
+        <!-- Proje 3 (Şablon / Yakında) -->
+        <article class="project-card glass-card reveal" data-category="other">
+          <div class="project-banner banner-soon">
+            <span class="project-tag">Geliştirme Aşamasında</span>
+            <div class="banner-title">YENİ PROJE<br />YAKINDA</div>
+          </div>
+          <div class="project-body">
+            <h3>Sıradaki Bağımsız Deneyim</h3>
+            <p>
+              Yeni oyun fikirleri, prototipler ve yazılım araçları üzerinde çalışmaya devam
+              ediyorum. Bu alanı yeni projelerini eklemek için doğrudan kullanabilirsin.
+            </p>
+            <div class="tech-pills">
+              <span>Godot 4</span>
+              <span>GDScript</span>
+              <span>Web / PC</span>
+            </div>
+            <div class="project-footer">
+              <a href="#iletisim" class="btn-link">Fikir Paylaş →</a>
+            </div>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- Yetenekler -->
+    <section id="yetenekler" class="section container">
+      <div class="section-head reveal">
+        <span class="eyebrow">03 / YETENEKLER & ARAÇLAR</span>
+        <h2>Kullandığım Teknolojiler</h2>
+      </div>
+      <div class="skills-grid">
+        <div class="skill-group glass-card reveal">
+          <h3>Oyun Motorları</h3>
+          <div class="skill-list">
+            <span>Unity 6 (URP 2D)</span>
+            <span>Godot 4</span>
+            <span>Android SurfaceView</span>
+          </div>
+        </div>
+        <div class="skill-group glass-card reveal">
+          <h3>Programlama</h3>
+          <div class="skill-list">
+            <span>C#</span>
+            <span>Kotlin</span>
+            <span>GDScript 2.0</span>
+            <span>HTML / CSS / JS</span>
+          </div>
+        </div>
+        <div class="skill-group glass-card reveal">
+          <h3>Oyun Tasarımı & Cila</h3>
+          <div class="skill-list">
+            <span>Game Feel &amp; VFX</span>
+            <span>RPG Denge &amp; Ekonomi</span>
+            <span>Pixel-Art UI / HUD</span>
+            <span>Otomatik Test (NUnit)</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- İletişim -->
+    <section id="iletisim" class="section container">
+      <div class="contact-box glass-card reveal">
+        <span class="eyebrow">04 / İLETİŞİM</span>
+        <h2>Birlikte Bir Şeyler Üretelim</h2>
+        <p>
+          Oyun projeleri, iş birlikleri veya sadece tanışmak için bana her zaman ulaşabilirsin.
+        </p>
+        <div class="contact-actions">
+          <a href="mailto:ypartsz5@gmail.com" class="btn btn-primary">E-posta Gönder</a>
+          <button class="btn btn-secondary" id="copyEmailBtn" data-email="ypartsz5@gmail.com">
+            E-postayı Kopyala
+          </button>
+        </div>
+        <div class="socials">
+          <a href="https://github.com/" target="_blank" rel="noopener noreferrer">GitHub</a>
+          <a href="https://itch.io/" target="_blank" rel="noopener noreferrer">itch.io</a>
+          <a href="https://instagram.com/" target="_blank" rel="noopener noreferrer">Instagram</a>
+          <a href="https://linkedin.com/" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-inner">
+      <span>© <span id="year"></span> Umut Can Şahin</span>
+      <span class="muted">Saf HTML / CSS / JS ile ücretsiz yayına hazır.</span>
+    </div>
+  </footer>
+
+  <!-- Proje Detay Modal -->
+  <div class="modal-backdrop" id="projectModal" hidden>
+    <div class="modal-card glass-card" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+      <button class="modal-close" id="modalClose" aria-label="Kapat">✕</button>
+      <span class="eyebrow" id="modalMeta"></span>
+      <h3 id="modalTitle"></h3>
+      <p id="modalDesc"></p>
+      <ul class="modal-bullets" id="modalBullets"></ul>
+    </div>
+  </div>
+
+  <!-- Toast -->
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <script src="script.js"></script>
+</body>
+</html>
